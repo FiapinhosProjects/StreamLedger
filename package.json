@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@getyoti/sdk-sandbox": "^1.7.0",
-    "chart.js": "^4.5.1",
+    "chart.js": "^4.6.3",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
     "next": "16.2.6",
